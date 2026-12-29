@@ -111,6 +111,7 @@ A collection of tools, resources, and learning materials for building and operat
 - [Woodpecker CI](https://woodpecker-ci.org/) - Simple CI engine.
 - [Drone](https://www.drone.io/) - Container-native CI/CD.
 - [Concourse](https://concourse-ci.org/) - Pipeline-based CI.
+- [SuperCI](https://github.com/supercorp-ai/superci) - Route GitHub Actions and GitLab CI jobs to self-hosted runners on your own machines or in your cloud accounts.
 
 ### GitOps
 - [ArgoCD](https://argo-cd.readthedocs.io/) - Declarative GitOps for Kubernetes.
